@@ -1,3 +1,3 @@
-<h1>Product Browse</h1>
+<h1>Product page</h1>
 
 <p> products coming soon</p>
