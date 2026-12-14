@@ -20,10 +20,15 @@
       </ul>
     </div>
   </div>
+  <div class="navbar-center">
+		<a href="/" class="btn btn-ghost text-xl flex items-center gap-2">
+			<img src="/logo.png" alt="Logo" class="h-25 w-auto" />
+		</a>
+	</div>
 
  
   <div class="navbar-center">
-    <a class="btn btn-ghost text-xl"><d>daisyUI</a>
+    <a class="btn btn-ghost text-xl"></a>
   </div>
   <div class="navbar-end">
     <button class="btn btn-ghost btn-circle">
