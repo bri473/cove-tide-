@@ -3,12 +3,11 @@
 </script>
 
 <h1>Broswe</h1>
-
-
 <p>We have {data.products.length} products.</p>
-<pre>{JSON.stringify(data.products,null,2)}</pre>
 
-<p>
-data.products[0].name: ${data.products[0].price}
-</p>
+<ul>
+    {#each data.products as products }
+        <li>{products.name}:${products.price}</li>
+    {/each}
+</ul>
 
