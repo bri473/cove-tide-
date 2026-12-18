@@ -1,3 +1,5 @@
+@import '@fontsource/great-vibes';
+
 @import 'tailwindcss';
 @plugin "daisyui"{
     themes: light --default
@@ -37,6 +39,12 @@
   --depth: 1;
   --noise: 1;
 }
+@theme{
+--font-sans:"space Grotesk Variable",sans-seif;
+--font-heading:"Great Vibes" ,cursive;}
+h1,h2,h3{body {
+  font-family: var(--font-heading) letter-spacing:0.02em; ;
+}}
 
 
 btn btn-accent 

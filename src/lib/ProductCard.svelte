@@ -14,7 +14,7 @@
     </div>
     {/if}
 </figure>
-<div class="card-body"> 
+<div class= "card-body"  > 
     <h2 class="card-title">{product.name}</h2>
    <p class="text-lg front-bold">${product.price}</p>
  <div> 
